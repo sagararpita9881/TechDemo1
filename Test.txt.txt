@@ -1,0 +1,3 @@
+Hello
+This is my first practical of git
+thank you!!!
